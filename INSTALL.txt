@@ -1,0 +1,72 @@
+====================================================
+  LUCKY AU — Install for Logic Pro (no local Xcode)
+====================================================
+
+Your Mac cannot compile this plugin. GitHub will compile
+it for you on a free cloud Mac. You then download and install.
+
+--------------------
+STEP 1 — GitHub account
+--------------------
+Go to https://github.com and create a free account (if needed).
+
+--------------------
+STEP 2 — New repository
+--------------------
+1. Click the + (top right) → New repository
+2. Name: Lucky
+3. Public
+4. Do NOT add README
+5. Create repository
+
+--------------------
+STEP 3 — Upload these files
+--------------------
+On the empty repo page:
+1. Click "uploading an existing file"
+2. Drag ALL files and folders from this zip into the browser
+   (CMakeLists.txt, Source/, .github/, INSTALL.txt)
+3. Click "Commit changes"
+
+OR use GitHub Desktop app if you prefer.
+
+--------------------
+STEP 4 — Build
+--------------------
+1. Open the "Actions" tab on the repo
+2. Click "Build Lucky AU for Logic"
+3. Click "Run workflow" → green "Run workflow"
+4. Wait 5–15 minutes until it shows a green checkmark
+
+--------------------
+STEP 5 — Download the AU
+--------------------
+1. Click the completed workflow run
+2. Scroll to "Artifacts"
+3. Download "Lucky-AU-Install"
+4. Unzip it — you should see Lucky.component
+
+--------------------
+STEP 6 — Install on your Mac
+--------------------
+Open Terminal and run:
+
+  mkdir -p ~/Library/Audio/Plug-Ins/Components
+  cp -R ~/Downloads/Lucky.component ~/Library/Audio/Plug-Ins/Components/
+
+(If the unzip created a folder, point cp at the .component inside it.)
+
+--------------------
+STEP 7 — Logic Pro
+--------------------
+1. Quit Logic completely
+2. Reopen Logic
+3. Track → Audio FX → Audio Units → Lucky Audio → Lucky
+
+If missing:
+  Logic → Settings → Plug-in Manager → search Lucky → enable / Reset & Rescan
+
+If macOS blocks it:
+  System Settings → Privacy & Security → Allow Anyway
+
+====================================================
